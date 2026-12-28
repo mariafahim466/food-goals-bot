@@ -78,7 +78,6 @@ def get_meal_options(craving, meal):
             text = block.text
 
     # Step 5: turn the JSON text into a Python dictionary
-  
     data = json.loads(text)
 
     # Step 6: return just the list of 3 options
