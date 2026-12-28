@@ -80,8 +80,6 @@ def get_meal_options(craving, meal):
     # Step 5: turn the JSON text into a Python dictionary
     # (if Claude ever adds extra text, this line will throw an error - that's
     # a good thing to handle later on Day 3)
-    # print("STOP REASON:", response.stop_reason)
-    # print("RAW TEXT:", repr(text[:300]))
     data = json.loads(text)
 
     # Step 6: return just the list of 3 options
